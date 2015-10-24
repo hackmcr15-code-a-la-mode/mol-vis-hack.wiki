@@ -7,3 +7,4 @@ Links that may be useful:
 
 * From Gael McGill: [The Protein Data Bank and Maya]()
 * From Gael McGill: [Tutorial on 'Molecular Maya'](https://www.youtube.com/watch?v=6HzQSqzqv2Q)
+* Autodesk web services API forums - http://forums.autodesk.com/t5/web-services-api/ct-p/94
