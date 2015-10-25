@@ -6,8 +6,11 @@ An example of this is leucine zippers. This protein motif is very common and is 
 
 Solving protein structures and finding binding sites using computers is still in its infancy and highly inaccurate. We need a deeper understanding of much of the physics behind it before we can rely on it. This means that the most effective way to identify binding sites and solve structures is still to get humans (preferably trained biochemists) to look at 3D models of the proteins. This was made obvious when some researchers created a game in which people were asked to fold a chain of amino acids to get a good score. They were able to predict protein structure much more accurately than the best available computer software.
 
-This is where our hack comes in. Using the browser 3D viewer provided by Autodesk we are able to provide a beautiful, modular, and user annotated 3D model of the proteins. The atom location data can be found on the rapidly expanding Protein data base (PDB). Today most online protein 3D viewers are rather crude and do not allow user to annotate different parts of the protein.
+This is where our hack comes in. Using the browser 3D viewer provided by Autodesk we are able to provide a beautiful, modular, and user annotated 3D model of the proteins. The atom location data can be found on the rapidly expanding Protein data base (PDB). Today most online protein 3D viewers are rather crude and do not allow user to annotate different parts of the protein. We want to change that.
 
+We are therefore building a pipeline to convert the PDB formatted code into an .fbx file in order for it to be read by the Autodesk software.
+
+The pipeline is set up as follows:
 
 1. PDB code --> VRML 2, .wrl file (via UCSF Chimera) --> .fbx file (via Blender)
 2. Hosting models in LMV via their bucket storage
