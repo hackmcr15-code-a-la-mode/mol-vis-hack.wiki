@@ -12,5 +12,6 @@ The pipeline is set up as follows:
 
 2. Hosting the converted format model files in the LMV API via their bucket storage.
 
-3. Checking against a list of already processed PDB codes, or generation of new 3D models and uploading to Autodesk.com
-4. Potential room for development: working with customised extensions for a given structure
+3. Checking against a list of already processed PDB codes, or generation of new 3D models and uploading to Autodesk.com.
+
+4. Potential room for development: working with customised extensions for any given structure.
