@@ -10,6 +10,7 @@ The pipeline is set up as follows:
 
 1. Automating successive file conversion from archival PDB code to VRML format and then through .wrl file format (via UCSF Chimera) into the LMV compatible .fbx file format (via Blender).
 
-2. Hosting the converted format model files in LMV via their bucket storage.
+2. Hosting the converted format model files in the LMV API via their bucket storage.
+
 3. Checking against a list of already processed PDB codes, or generation of new 3D models and uploading to Autodesk.com
 4. Potential room for development: working with customised extensions for a given structure
