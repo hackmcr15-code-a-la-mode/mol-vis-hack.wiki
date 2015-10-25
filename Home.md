@@ -1,6 +1,6 @@
 Welcome to the mol-vis-hack wiki! See the sidebar links to view more information.
 
-Using the browser-based 3D Large-Model Viewer API provided by Autodesk we aim to be able to provide beautiful, modular, and user annotated 3D models of proteins. 
+Using the browser-based 3D Large-Model Viewer API provided by Autodesk we aim to be able to provide beautiful modular and user annotated 3D models of proteins and other molecular structures. 
 
 The atomic location data can be found on the rapidly expanding Protein data base (PDB). Today most online protein 3D viewers are rather crude.
 
